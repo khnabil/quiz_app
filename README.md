@@ -1,17 +1,21 @@
-# quiz_app
+# Student Grade Tracker
 
-A new Flutter project.
+A Flutter application built to track student subjects, marks, and grades. This project demonstrates strict state management utilizing the `provider` package with absolutely zero usage of `setState`.
 
-## Getting Started
+## Features
+* **Add Subjects:** A validated form to input subject names and marks (0-100).
+* **Subject List:** View all entered subjects with their computed letter grades. Includes swipe-to-delete functionality.
+* **Live Summary:** A dashboard displaying total subjects, average mark, overall grade, and total passed subjects, updating instantly via Provider.
+* **Custom Theming:** A dynamic light and dark mode toggle built directly into the AppBar, utilizing strictly custom `ThemeData` with no default or hardcoded colors in the UI files.
 
-This project is a starting point for a Flutter application.
+## Technical Details
+* **State Management:** `provider` (ChangeNotifier)
+* **Data Processing:** Utilizes `.map()`, `.fold()`, and `.where()` for summary calculations.
+* **Architecture:** 100% StatelessWidgets.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+1. Ensure you have the Flutter SDK installed and an emulator/device running.
+2. Clone this repository.
+3. Navigate to the project root directory in your terminal.
+4. Run `flutter pub get` to install dependencies (specifically `provider`).
+5. Run `flutter run` to launch the app.
